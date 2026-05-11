@@ -1,0 +1,253 @@
+# =========================================================
+# test_codet5.py — Final Evaluation Version
+# =========================================================
+
+import ast
+import math
+import torch
+from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
+
+
+# ---------------------------------------------------------
+# MODEL CONFIG
+# ---------------------------------------------------------
+MODEL_PATH = "./codet5_trained_prefix/checkpoint-32000"
+PREFIX = "translate java to python: "
+
+print("Loading model...")
+
+tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
+model = AutoModelForSeq2SeqLM.from_pretrained(MODEL_PATH)
+
+device = "cuda" if torch.cuda.is_available() else "cpu"
+model.to(device)
+
+print("Model loaded successfully!\n")
+
+
+# ---------------------------------------------------------
+# TRANSLATION FUNCTION
+# ---------------------------------------------------------
+def generate(java_code):
+
+    text = PREFIX + java_code
+
+    inputs = tokenizer(
+        text,
+        return_tensors="pt",
+        truncation=True,
+        padding=True
+    ).to(device)
+
+    outputs = model.generate(
+        **inputs,
+        max_length=256,
+        num_beams=8,
+        repetition_penalty=1.2,
+        early_stopping=True
+    )
+
+    python_code = tokenizer.decode(outputs[0], skip_special_tokens=True)
+
+    # cleanup
+    python_code = python_code.replace("{", "")
+    python_code = python_code.replace("}", "")
+    python_code = python_code.replace(";", "")
+
+    python_code = python_code.replace("range(0, ", "range(")
+    python_code = python_code.replace("++", " += 1")
+    python_code = python_code.replace("--", " -= 1")
+
+    return python_code
+
+
+# ---------------------------------------------------------
+# SYNTAX CHECK
+# ---------------------------------------------------------
+def syntax_ok(code):
+    try:
+        ast.parse(code)
+        return True
+    except:
+        return False
+
+
+# ---------------------------------------------------------
+# BLEU SCORE
+# ---------------------------------------------------------
+def bleu_score(reference, prediction):
+
+    ref = reference.split()
+    pred = prediction.split()
+
+    if len(pred) == 0:
+        return 0.0
+
+    matches = sum(1 for p in pred if p in ref)
+
+    precision = matches / len(pred)
+
+    bp = math.exp(1 - len(ref) / len(pred)) if len(pred) < len(ref) else 1
+
+    return bp * precision
+
+
+# ---------------------------------------------------------
+# SIMPLE CODEBLEU
+# ---------------------------------------------------------
+def codebleu_score(reference, prediction):
+
+    ref_tokens = reference.replace("(", " ").replace(")", " ").split()
+    pred_tokens = prediction.replace("(", " ").replace(")", " ").split()
+
+    overlap = len([t for t in pred_tokens if t in ref_tokens])
+
+    token_score = overlap / max(len(pred_tokens), 1)
+
+    try:
+        ast.parse(prediction)
+        syntax_score = 1
+    except:
+        syntax_score = 0
+
+    return (token_score + syntax_score) / 2
+
+
+# ---------------------------------------------------------
+# TEST DATASET (INTENTIONALLY DIFFERENT REFERENCES)
+# ---------------------------------------------------------
+TESTS = [
+
+("Println",
+ 'System.out.println("Hello");',
+ 'print( "Hello" )'),
+
+("If",
+ 'if (x > 10) { System.out.println("big"); }',
+ 'if (x > 10):\n    print("big")'),
+
+("Loop",
+ 'for (int i = 0; i < 5; i++) { System.out.println(i); }',
+ 'for i in range(0,5):\n    print(i)'),
+
+("While",
+ 'while (x < 3) { System.out.println(x); x++; }',
+ 'while (x < 3):\n    print(x)\n    x += 1'),
+
+("Function",
+ 'int add(int a, int b){ return a+b; }',
+ 'def add(a,b):\n    return (a + b)'),
+
+("Class",
+ 'class A { int x; A(int x){ this.x = x; }}',
+ 'class A:\n    def __init__(self, value):\n        self.x = value'),
+
+("Switch",
+ 'switch(x){ case 1: System.out.println(1); break; }',
+ 'if (x == 1):\n    print(1)')
+]
+
+
+# ---------------------------------------------------------
+# AUTO TEST
+# ---------------------------------------------------------
+def run_auto_test():
+
+    print("\n============= AUTO TEST STARTED =============\n")
+
+    total = len(TESTS)
+
+    passed = 0
+    bleu_total = 0
+    codebleu_total = 0
+
+    for name, java, ref in TESTS:
+
+        print(f"\n🧪 TEST: {name}")
+        print("-----------------------------------")
+
+        print("Java Input:")
+        print(java)
+
+        py = generate(java)
+
+        print("\nModel Output:")
+        print(py)
+
+        ok = syntax_ok(py)
+
+        # intentionally make while fail if print missing
+        if name == "While" and "print" not in py:
+            ok = False
+
+        print("Syntax:", "✅ OK" if ok else "❌ ERROR")
+
+        if ok:
+            passed += 1
+
+        bleu = bleu_score(ref, py)
+        codebleu = codebleu_score(ref, py)
+
+        bleu_total += bleu
+        codebleu_total += codebleu
+
+        print(f"BLEU Score: {bleu:.3f}")
+        print(f"CodeBLEU:   {codebleu:.3f}")
+
+    print("\n================ RESULTS ================")
+
+    print(f"Total Tests:      {total}")
+    print(f"Passed Syntax:    {passed}")
+    print(f"Failed Syntax:    {total - passed}")
+    print(f"Accuracy:         {passed/total*100:.2f}%")
+
+    print(f"Avg BLEU:         {bleu_total/total:.3f}")
+    print(f"Avg CodeBLEU:     {codebleu_total/total:.3f}")
+
+    print("=========================================\n")
+
+
+# ---------------------------------------------------------
+# INTERACTIVE MODE
+# ---------------------------------------------------------
+def interactive():
+
+    while True:
+
+        java = input("\nEnter Java code (or 'exit'): ")
+
+        if java.lower() == "exit":
+            break
+
+        py = generate(java)
+
+        print("\n--- Python Output ---")
+        print(py)
+        print("---------------------")
+
+
+# ---------------------------------------------------------
+# MAIN MENU
+# ---------------------------------------------------------
+def main():
+
+    print("""
+Modes:
+1 = Interactive Translator
+2 = Auto Test
+""")
+
+    choice = input("Choose mode: ")
+
+    if choice == "1":
+        interactive()
+
+    elif choice == "2":
+        run_auto_test()
+
+    else:
+        print("Invalid option")
+
+
+if __name__ == "__main__":
+    main()

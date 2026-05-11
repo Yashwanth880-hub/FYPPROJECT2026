@@ -1,0 +1,3900 @@
+
+class W0 {
+    public static void main(String[] args) {
+        int x = 5;
+        while (x <= 8) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W1 {
+    public static void main(String[] args) {
+        int x = 3;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W2 {
+    public static void main(String[] args) {
+        int x = 1;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W3 {
+    public static void main(String[] args) {
+        int x = 1;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W4 {
+    public static void main(String[] args) {
+        int x = 1;
+        while (x <= 5) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W5 {
+    public static void main(String[] args) {
+        int x = 5;
+        while (x <= 5) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W6 {
+    public static void main(String[] args) {
+        int x = 3;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W7 {
+    public static void main(String[] args) {
+        int x = 1;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W8 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 5) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W9 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 7) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W10 {
+    public static void main(String[] args) {
+        int x = 3;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W11 {
+    public static void main(String[] args) {
+        int x = 1;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W12 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W13 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W14 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 8) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W15 {
+    public static void main(String[] args) {
+        int x = 3;
+        while (x <= 7) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W16 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W17 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W18 {
+    public static void main(String[] args) {
+        int x = 2;
+        while (x <= 6) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W19 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 7) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W20 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W21 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 6) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W22 {
+    public static void main(String[] args) {
+        int x = 2;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W23 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W24 {
+    public static void main(String[] args) {
+        int x = 2;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W25 {
+    public static void main(String[] args) {
+        int x = 3;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W26 {
+    public static void main(String[] args) {
+        int x = 1;
+        while (x <= 8) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W27 {
+    public static void main(String[] args) {
+        int x = 5;
+        while (x <= 7) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W28 {
+    public static void main(String[] args) {
+        int x = 5;
+        while (x <= 8) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W29 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 6) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W30 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 8) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W31 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 7) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W32 {
+    public static void main(String[] args) {
+        int x = 2;
+        while (x <= 7) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W33 {
+    public static void main(String[] args) {
+        int x = 2;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W34 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W35 {
+    public static void main(String[] args) {
+        int x = 5;
+        while (x <= 6) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W36 {
+    public static void main(String[] args) {
+        int x = 3;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W37 {
+    public static void main(String[] args) {
+        int x = 2;
+        while (x <= 6) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W38 {
+    public static void main(String[] args) {
+        int x = 2;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W39 {
+    public static void main(String[] args) {
+        int x = 4;
+        while (x <= 8) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W40 {
+    public static void main(String[] args) {
+        int x = 1;
+        while (x <= 5) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W41 {
+    public static void main(String[] args) {
+        int x = 3;
+        while (x <= 6) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W42 {
+    public static void main(String[] args) {
+        int x = 1;
+        while (x <= 8) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W43 {
+    public static void main(String[] args) {
+        int x = 1;
+        while (x <= 6) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W44 {
+    public static void main(String[] args) {
+        int x = 5;
+        while (x <= 9) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W45 {
+    public static void main(String[] args) {
+        int x = 5;
+        while (x <= 6) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W46 {
+    public static void main(String[] args) {
+        int x = 1;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W47 {
+    public static void main(String[] args) {
+        int x = 5;
+        while (x <= 10) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W48 {
+    public static void main(String[] args) {
+        int x = 3;
+        while (x <= 5) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class W49 {
+    public static void main(String[] args) {
+        int x = 3;
+        while (x <= 6) {
+            System.out.println(x);
+            x++;
+        }
+    }
+}
+
+class N0 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N1 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N2 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N3 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N4 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N5 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N6 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N7 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N8 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N9 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N10 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N11 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N12 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N13 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N14 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N15 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N16 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N17 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N18 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N19 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N20 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N21 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N22 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N23 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N24 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N25 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N26 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N27 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N28 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N29 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N30 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N31 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N32 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N33 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N34 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N35 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N36 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N37 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N38 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N39 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N40 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N41 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N42 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N43 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N44 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N45 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N46 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N47 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N48 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class N49 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        while (i1 <= 3) {
+            int j = 1;
+            while (j <= 2) {
+                System.out.println(j);
+                j++;
+            }
+            i1++;
+        }
+    }
+}
+
+class I0 {
+    public static void main(String[] args) {
+        int a = 5;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I1 {
+    public static void main(String[] args) {
+        int a = 20;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I2 {
+    public static void main(String[] args) {
+        int a = 17;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I3 {
+    public static void main(String[] args) {
+        int a = 5;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I4 {
+    public static void main(String[] args) {
+        int a = 19;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I5 {
+    public static void main(String[] args) {
+        int a = 15;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I6 {
+    public static void main(String[] args) {
+        int a = 3;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I7 {
+    public static void main(String[] args) {
+        int a = 3;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I8 {
+    public static void main(String[] args) {
+        int a = 2;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I9 {
+    public static void main(String[] args) {
+        int a = 1;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I10 {
+    public static void main(String[] args) {
+        int a = 18;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I11 {
+    public static void main(String[] args) {
+        int a = 7;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I12 {
+    public static void main(String[] args) {
+        int a = 18;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I13 {
+    public static void main(String[] args) {
+        int a = 19;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I14 {
+    public static void main(String[] args) {
+        int a = 1;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I15 {
+    public static void main(String[] args) {
+        int a = 5;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I16 {
+    public static void main(String[] args) {
+        int a = 6;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I17 {
+    public static void main(String[] args) {
+        int a = 20;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I18 {
+    public static void main(String[] args) {
+        int a = 10;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I19 {
+    public static void main(String[] args) {
+        int a = 5;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I20 {
+    public static void main(String[] args) {
+        int a = 20;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I21 {
+    public static void main(String[] args) {
+        int a = 1;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I22 {
+    public static void main(String[] args) {
+        int a = 9;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I23 {
+    public static void main(String[] args) {
+        int a = 10;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I24 {
+    public static void main(String[] args) {
+        int a = 11;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I25 {
+    public static void main(String[] args) {
+        int a = 9;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I26 {
+    public static void main(String[] args) {
+        int a = 11;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I27 {
+    public static void main(String[] args) {
+        int a = 14;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I28 {
+    public static void main(String[] args) {
+        int a = 6;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I29 {
+    public static void main(String[] args) {
+        int a = 6;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I30 {
+    public static void main(String[] args) {
+        int a = 1;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I31 {
+    public static void main(String[] args) {
+        int a = 19;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I32 {
+    public static void main(String[] args) {
+        int a = 11;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I33 {
+    public static void main(String[] args) {
+        int a = 17;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I34 {
+    public static void main(String[] args) {
+        int a = 17;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I35 {
+    public static void main(String[] args) {
+        int a = 3;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I36 {
+    public static void main(String[] args) {
+        int a = 5;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I37 {
+    public static void main(String[] args) {
+        int a = 5;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I38 {
+    public static void main(String[] args) {
+        int a = 9;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I39 {
+    public static void main(String[] args) {
+        int a = 5;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I40 {
+    public static void main(String[] args) {
+        int a = 1;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I41 {
+    public static void main(String[] args) {
+        int a = 6;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I42 {
+    public static void main(String[] args) {
+        int a = 13;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I43 {
+    public static void main(String[] args) {
+        int a = 9;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I44 {
+    public static void main(String[] args) {
+        int a = 13;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I45 {
+    public static void main(String[] args) {
+        int a = 14;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I46 {
+    public static void main(String[] args) {
+        int a = 4;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I47 {
+    public static void main(String[] args) {
+        int a = 18;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I48 {
+    public static void main(String[] args) {
+        int a = 2;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class I49 {
+    public static void main(String[] args) {
+        int a = 17;
+        if (a > 10) {
+            System.out.println(1);
+        } else {
+            System.out.println(2);
+        }
+    }
+}
+
+class E0 {
+    public static void main(String[] args) {
+        int a = 13;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E1 {
+    public static void main(String[] args) {
+        int a = 61;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E2 {
+    public static void main(String[] args) {
+        int a = 23;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E3 {
+    public static void main(String[] args) {
+        int a = 23;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E4 {
+    public static void main(String[] args) {
+        int a = 76;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E5 {
+    public static void main(String[] args) {
+        int a = 51;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E6 {
+    public static void main(String[] args) {
+        int a = 19;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E7 {
+    public static void main(String[] args) {
+        int a = 43;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E8 {
+    public static void main(String[] args) {
+        int a = 80;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E9 {
+    public static void main(String[] args) {
+        int a = 18;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E10 {
+    public static void main(String[] args) {
+        int a = 56;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E11 {
+    public static void main(String[] args) {
+        int a = 83;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E12 {
+    public static void main(String[] args) {
+        int a = 37;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E13 {
+    public static void main(String[] args) {
+        int a = 13;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E14 {
+    public static void main(String[] args) {
+        int a = 61;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E15 {
+    public static void main(String[] args) {
+        int a = 1;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E16 {
+    public static void main(String[] args) {
+        int a = 75;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E17 {
+    public static void main(String[] args) {
+        int a = 12;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E18 {
+    public static void main(String[] args) {
+        int a = 71;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E19 {
+    public static void main(String[] args) {
+        int a = 46;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E20 {
+    public static void main(String[] args) {
+        int a = 36;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E21 {
+    public static void main(String[] args) {
+        int a = 55;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E22 {
+    public static void main(String[] args) {
+        int a = 64;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E23 {
+    public static void main(String[] args) {
+        int a = 48;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E24 {
+    public static void main(String[] args) {
+        int a = 100;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E25 {
+    public static void main(String[] args) {
+        int a = 70;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E26 {
+    public static void main(String[] args) {
+        int a = 48;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E27 {
+    public static void main(String[] args) {
+        int a = 82;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E28 {
+    public static void main(String[] args) {
+        int a = 74;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E29 {
+    public static void main(String[] args) {
+        int a = 47;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E30 {
+    public static void main(String[] args) {
+        int a = 76;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E31 {
+    public static void main(String[] args) {
+        int a = 9;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E32 {
+    public static void main(String[] args) {
+        int a = 58;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E33 {
+    public static void main(String[] args) {
+        int a = 49;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E34 {
+    public static void main(String[] args) {
+        int a = 57;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E35 {
+    public static void main(String[] args) {
+        int a = 20;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E36 {
+    public static void main(String[] args) {
+        int a = 37;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E37 {
+    public static void main(String[] args) {
+        int a = 95;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E38 {
+    public static void main(String[] args) {
+        int a = 1;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E39 {
+    public static void main(String[] args) {
+        int a = 9;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E40 {
+    public static void main(String[] args) {
+        int a = 29;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E41 {
+    public static void main(String[] args) {
+        int a = 37;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E42 {
+    public static void main(String[] args) {
+        int a = 38;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E43 {
+    public static void main(String[] args) {
+        int a = 58;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E44 {
+    public static void main(String[] args) {
+        int a = 75;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E45 {
+    public static void main(String[] args) {
+        int a = 43;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E46 {
+    public static void main(String[] args) {
+        int a = 2;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E47 {
+    public static void main(String[] args) {
+        int a = 1;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E48 {
+    public static void main(String[] args) {
+        int a = 1;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class E49 {
+    public static void main(String[] args) {
+        int a = 23;
+        if (a > 70) {
+            System.out.println(1);
+        } else if (a > 40) {
+            System.out.println(2);
+        } else {
+            System.out.println(3);
+        }
+    }
+}
+
+class A0 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A1 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A2 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A3 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A4 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A5 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A6 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A7 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A8 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A9 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A10 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A11 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A12 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A13 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A14 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A15 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A16 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A17 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A18 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A19 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A20 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A21 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A22 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A23 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A24 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A25 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A26 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A27 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A28 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A29 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A30 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A31 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A32 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A33 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A34 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A35 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A36 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A37 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A38 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A39 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A40 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A41 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A42 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A43 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A44 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A45 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A46 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A47 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A48 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class A49 {
+    public static void main(String[] args) {
+        int arr[] = {1,2,3,4};
+        System.out.println(arr[0]);
+    }
+}
+
+class F0 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F1 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F2 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F3 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F4 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F5 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F6 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F7 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F8 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F9 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F10 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F11 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F12 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F13 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F14 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F15 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F16 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F17 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F18 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F19 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F20 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F21 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F22 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F23 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F24 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F25 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F26 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F27 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F28 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F29 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F30 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F31 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F32 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F33 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F34 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F35 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F36 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F37 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F38 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F39 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F40 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F41 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F42 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F43 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F44 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F45 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F46 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F47 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F48 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class F49 {
+    static int add(int a, int b) {
+        return a + b;
+    }
+    public static void main(String[] args) {
+        System.out.println(add(2,3));
+    }
+}
+
+class M0 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M1 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M2 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M3 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M4 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M5 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M6 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M7 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M8 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M9 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M10 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M11 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M12 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M13 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M14 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M15 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M16 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M17 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M18 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M19 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M20 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M21 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M22 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M23 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M24 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M25 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M26 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M27 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M28 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M29 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M30 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M31 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M32 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M33 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M34 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M35 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M36 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M37 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M38 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M39 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M40 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M41 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M42 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M43 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M44 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M45 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M46 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M47 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M48 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}
+
+class M49 {
+    public static void main(String[] args) {
+        int i1 = 1;
+        int sum = 0;
+        while (i1 <= 5) {
+            if (i1 % 2 == 0) {
+                sum = sum + i1;
+            }
+            i1++;
+        }
+        System.out.println(sum);
+    }
+}

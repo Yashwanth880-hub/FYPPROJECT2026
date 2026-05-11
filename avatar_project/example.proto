@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+message BytesList {
+  repeated bytes value = 1;
+}
+
+message Feature {
+  oneof kind {
+    BytesList bytes_list = 1;
+  }
+}
+
+message Features {
+  map<string, Feature> feature = 1;
+}
+
+message Example {
+  Features features = 1;
+}

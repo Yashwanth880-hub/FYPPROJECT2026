@@ -1,0 +1,36 @@
+# Models
+*.pt
+*.bin
+*.ckpt
+
+# Large datasets
+*.jsonl
+*.tfrecord
+*.zip
+*.tar
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+codet5_env/
+
+# Training folders
+trained_multiline_model/
+codet5_trained/
+codet5_trained_prefix/
+codet5_trained_prefix_old/
+
+# Data folders
+data/
+
+# VSCode
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+starcoder_java_python/sc_env/
+starcoder_java_python/starcoder_lora_model/
+all_results.txt

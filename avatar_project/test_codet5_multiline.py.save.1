@@ -1,0 +1,146 @@
+import ast
+import re
+import torch
+from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
+
+MODEL_PATH = "./trained_multiline_model"
+PREFIX = "translate java to python: "
+
+print("Loading model...")
+
+tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
+model = AutoModelForSeq2SeqLM.from_pretrained(MODEL_PATH)
+
+device = "cuda" if torch.cuda.is_available() else "cpu"
+model.to(device)
+
+print("Model loaded successfully!\n")
+
+# -------------------------------
+# MODEL
+# -------------------------------
+def generate(java_code):
+    inputs = tokenizer(PREFIX + java_code, return_tensors="pt",
+                       truncation=True, padding=True).to(device)
+
+    outputs = model.generate(**inputs, max_length=512, num_beams=5)
+    return tokenizer.decode(outputs[0], skip_special_tokens=True).strip()
+
+# -------------------------------
+# RULE BASED (IMPROVED)
+# -------------------------------
+
+# -------------------------------
+# SYNTAX CHECK
+# -------------------------------
+def syntax_ok(code):
+    try:
+        ast.parse(code)
+        return True
+    except:
+        return False
+
+# -------------------------------
+# 🔥 SEMANTIC CHECK (NEW)
+# -------------------------------
+def semantic_check(java, python):
+
+    score = 0
+
+    if "while" in java and "while" in python:
+        score += 1
+
+    if "for" in java and "for" in python:
+        score += 1
+
+    if "if" in java and "if" in python:
+        score += 1
+
+    if "else" in java and "else" in python:
+        score += 1
+
+    if "System.out.println" in java and "print" in python:
+        score += 1
+
+    return score / 5
+
+# -------------------------------
+# BLEU
+# -------------------------------
+def bleu(ref, pred):
+    ref_tokens = ref.split()
+    pred_tokens = pred.split()
+    if not pred_tokens:
+        return 0
+    match = sum(1 for w in pred_tokens if w in ref_tokens)
+    return match / len(pred_tokens)
+
+# -------------------------------
+# MANUAL EVALUATION
+# -------------------------------
+def manual_evaluation(generated):
+
+    print("\nPaste MANUAL correct Python code (END):\n")
+
+    lines = []
+    while True:
+        line = input()
+        if line.strip() == "END":
+            break
+        lines.append(line)
+
+    manual = "\n".join(lines)
+
+    gen_lines = generated.strip().split("\n")
+    man_lines = manual.strip().split("\n")
+
+    total = max(len(gen_lines), len(man_lines))
+    correct = 0
+
+    for g, m in zip(gen_lines, man_lines):
+        if g.strip() == m.strip():
+            correct += 1
+
+    acc = (correct / total) * 100 if total > 0 else 0
+
+    print("\n===== MANUAL =====")
+    print(f"Accuracy: {acc:.2f}%")
+
+# -------------------------------
+# MAIN
+# -------------------------------
+def run():
+
+    print("Paste Java code (END):\n")
+
+    lines = []
+    while True:
+        line = input()
+        if line.strip() == "END":
+            break
+        lines.append(line)
+
+    java_code = "\n".join(lines)
+
+    py = rule_based_translate(java_code)
+
+    if len(py.strip()) < 10:
+        py = generate(java_code)
+
+    print("\n===== PYTHON =====\n")
+    print(py)
+
+    print("\n===== ANALYSIS =====")
+    print("Syntax:", "OK" if syntax_ok(py) else "ERROR")
+
+    print("\n===== SCORES =====")
+    print("BLEU:", round(bleu(java_code, py), 3))
+    print("Semantic:", round(semantic_check(java_code, py), 3))
+
+    ch = input("\nManual evaluation? (y/n): ")
+    if ch == "y":
+        manual_evaluation(py)
+
+# -------------------------------
+if __name__ == "__main__":
+    run()

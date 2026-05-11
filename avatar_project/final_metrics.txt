@@ -1,0 +1,9 @@
+CodeT5 Final Evaluation
+
+Total Programs: 1500
+Syntax Correct: 1500
+Failed: 0
+
+Accuracy: 100.00%
+Average BLEU: 0.547
+Average CodeBLEU: 0.760
